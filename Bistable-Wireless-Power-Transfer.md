@@ -1,4 +1,4 @@
-# Welcome to the Bistable_Wireless_Power_Transfer project!
+# Welcome to the Bistable Wireless Power Transfer project!
 
 ## Aim
 To design a safe and efficient wireless power transfer (WPT) to charge implantable biomedical devices. 
