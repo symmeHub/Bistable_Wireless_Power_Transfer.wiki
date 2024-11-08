@@ -9,10 +9,10 @@ We aim at reducing this frequency to ~1 Hz, to limit the absorption into the bod
 
 
 ## Concept
-To decrease the frequency of magnetic field we proposed to:
+To decrease the frequency of magnetic field we proposed to:\
 * Use a mechanical receiver (instead of inductive) to lower the natural pulsation.
-* Exploit structural multistability to enhance low-frequency energetic behaviours.
-To achieve this, we designed a receiver with:
+* Exploit structural multistability to enhance low-frequency energetic behaviours.\
+To achieve this, we designed a receiver with:\
 * A buckled-beams based structure inducing bistability.
 * A magnetic mass moving with the B field.
 * A piezoelectric stack converting mechanical energy to an electrical form.
