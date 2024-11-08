@@ -16,6 +16,9 @@ To decrease the frequency of magnetic field we proposed to:
 To achieve this, we designed a receiver with:
 * A buckled-beams based structure inducing bistability.
 * A magnetic mass moving with the B field.
+
 * A piezoelectric stack converting mechanical energy to an electrical form.
 
 ![path2550-3-2-9-1](https://github.com/user-attachments/assets/50f384fb-b7aa-4e48-a82d-2f1c9a4ef84a)
+
+![animated_duffing_mpl](https://github.com/user-attachments/assets/7850213b-1c44-4a84-9caa-947c67d1430e)
