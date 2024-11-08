@@ -5,7 +5,7 @@ To design a safe and efficient wireless power transfer (WPT) to charge implantab
 Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which is incompatible with health standards.\
 We aim at reducing this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
-![Body_layers](https://github.com/user-attachments/assets/a0f794f9-9322-4941-8a29-66e2408cd621)
+![Body_layers](https://github.com/user-attachments/assets/0fce782e-7c7f-488c-a9d3-a12b8201c27d)
 
 
 ## Concept
