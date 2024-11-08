@@ -1,5 +1,8 @@
 # Welcome to the Bistable Wireless Power Transfer project!
 
+![Bistable_WPT_Logo](https://github.com/user-attachments/assets/a7078e45-85d0-47c3-9dbf-860515d3938f)
+
+
 ## Aim
 To design a safe and efficient wireless power transfer (WPT) to charge implantable biomedical devices.\
 Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which is incompatible with health standards.\
