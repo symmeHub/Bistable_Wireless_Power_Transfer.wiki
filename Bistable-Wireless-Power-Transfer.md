@@ -15,7 +15,7 @@ Exposure to strong magnetic field could induce electric currents and heat within
 Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which is incompatible with health standards.\
 We aim at reducing this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
-<img src="https://github.com/user-attachments/assets/0fce782e-7c7f-488c-a9d3-a12b8201c27d" width="48">
+![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/0fce782e-7c7f-488c-a9d3-a12b8201c27d)
 
 ## Concept
 To decrease the frequency of magnetic field we proposed to:
