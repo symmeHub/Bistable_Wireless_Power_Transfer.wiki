@@ -9,7 +9,7 @@ To design a safe and efficient wireless power transfer (WPT) to charge implantab
 ## Health impact of magnetic field
 Exposure to strong magnetic field could induce electric currents and heat within the human body in what is known as a "stimulation effect." The level of electric currents induced varies depending on the strength and frequency of magnetic fields.
 
-<img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" width="150" height="280">
+<img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" height="280">
 
 ## Wireless Power Transfer for Medical Application
 Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which is incompatible with health standards.\
