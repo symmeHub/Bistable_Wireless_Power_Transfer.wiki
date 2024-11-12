@@ -20,8 +20,7 @@ Moreover, a lower frequency magnetic field will have an easier time passing thro
 
 ## Wireless Power Transfer for Medical Application
 The most traditional WPT transmitters technology work on the principle of electromagnetic induction. When a sinusoidal magnetic field...
-![GIF_coil_receiver](https://github.com/user-attachments/assets/37370a01-53e8-48fc-ab30-3e3c5faa72fb)
-
+<img src="https://github.com/user-attachments/assets/37370a01-53e8-48fc-ab30-3e3c5faa72fb" width="500">\
 
 operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
 Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
