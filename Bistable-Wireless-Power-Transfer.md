@@ -19,7 +19,7 @@ As seen on the diagram, in order to use a magnetic field with a greater amplitud
 Moreover, a lower frequency magnetic field will have an easier time passing through conductive materials like a steel housing of an implanted device.
 
 ## Wireless Power Transfer for Medical Application
-The most traditional WPT transmitters technology work on the principle of electromagnetic induction. When a sinusoidal magnetic field...
+The most traditional WPT transmitters technology work on the principle of electromagnetic induction. When a sinusoidal magnetic field pass in a coil, it produce a sinusoidal electric current of the same frequency.\
 <img src="https://github.com/user-attachments/assets/37370a01-53e8-48fc-ab30-3e3c5faa72fb" width="500">\
 
 operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
