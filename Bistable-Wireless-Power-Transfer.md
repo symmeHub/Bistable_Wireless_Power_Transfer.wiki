@@ -1,21 +1,29 @@
-# Welcome to the Bistable Wireless Power Transfer project!
+# Welcome to the Non-linear Electromecanique Receiver for Wireless Power Transfer project!
 
 ![Bistable_WPT_Logo](https://github.com/user-attachments/assets/a7078e45-85d0-47c3-9dbf-860515d3938f)
 
 
 ## Aim
-To design a safe and efficient wireless power transfer (WPT) to charge implantable biomedical devices.
+The use of implanted biomedical devices has significantly increased in modern medicine. To supply these devices without requiring regular surgery, we focus on wireless power transfer through the human body.
 
 ## Health impact of magnetic field
-Exposure to strong magnetic field could induce electric currents and heat within the human body in what is known as a "stimulation effect." The level of electric currents induced varies depending on the strength and frequency of magnetic fields.
+Like warming up food in a microwave oven, exposure to strong and high frequency magnetic field induce heat up to the Hyperthermia. An other undesired outcome is the apparition of electric currents within the human body, and if sufficiently large could cause stimulation of nerves and muscles or affect other biological processes. [[1]](https://www.epfl.ch/campus/security-safety/en/lab-safety/hazards/static-magnetic-fields-hazard/)
 
-<img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" height="280">
+<img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" height="280">\
+\
+To prevent the use of dangerous magnetic field, organizations like the ICNIRP suggest the use of norms and guidelines. [[2]](https://www.icnirp.org/cms/upload/publications/ICNIRPemfgdl.pdf)
+
+<img src="https://github.com/user-attachments/assets/6e3ba815-5482-4ee3-af12-be4c877300d4" width="500">\
+\
+As seen on the diagram, in order to use a magnetic field with a greater amplitude we must decrease the frequency of said magnetic field to avoid any risk on the health of the patient.\
+Moreover, a lower frequency magnetic field will have an easier time passing through conductive materials like a steel housing of an implanted device.
 
 ## Wireless Power Transfer for Medical Application
-Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which is incompatible with health standards.\
-We aim at reducing this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
+Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
+Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
-![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/0fce782e-7c7f-488c-a9d3-a12b8201c27d)
+![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/2610efd7-850f-4923-92ae-34bd85f0e108)
+
 
 ## Concept
 To decrease the frequency of magnetic field we proposed to:
