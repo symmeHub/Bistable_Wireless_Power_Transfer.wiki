@@ -24,7 +24,7 @@ The most traditional WPT transmitters technology work on the principle of electr
 Those receivers operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
 To resolve this issue, some research groups proposed using electromechanical receivers instead. The simplest design works by replacing the coil by a cantilever beam with a magnet at its tip. The sinusoidal magnetic field applies a force on the magnet that bend the beam. Then, a piezoelectric patch enables to convert the mecanical energy in electrical one.  
 
-<img src="https://github.com/user-attachments/assets/705bcb74-1ad1-4637-90d1-6b1ab84cb9c2" width="500">\
+<img src="https://github.com/user-attachments/assets/2c6d4efe-4872-4d48-82b9-04e0e5fcba56" width="500">\
 \
 Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
