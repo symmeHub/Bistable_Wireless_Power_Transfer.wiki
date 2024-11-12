@@ -22,7 +22,7 @@ Moreover, a lower frequency magnetic field will have an easier time passing thro
 Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
 Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
-![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/2610efd7-850f-4923-92ae-34bd85f0e108)
+![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/60158c74-7ae2-4d9e-acd2-76389f778a93)
 
 
 ## Concept
