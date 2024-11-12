@@ -19,8 +19,13 @@ As seen on the diagram, in order to use a magnetic field with a greater amplitud
 Moreover, a lower frequency magnetic field will have an easier time passing through conductive materials like a steel housing of an implanted device.
 
 ## Wireless Power Transfer for Medical Application
-Traditional inductive WPT transmitters operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
+The most traditional WPT transmitters technology work on the principle of electromagnetic induction. When a sinusoidal magnetic field...
+![GIF_coil_receiver](https://github.com/user-attachments/assets/37370a01-53e8-48fc-ab30-3e3c5faa72fb)
+
+
+operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
 Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
+
 
 ![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/60158c74-7ae2-4d9e-acd2-76389f778a93)
 
