@@ -26,19 +26,15 @@ To resolve this issue, some research groups proposed using electromechanical rec
 
 <img src="https://github.com/user-attachments/assets/2c6d4efe-4872-4d48-82b9-04e0e5fcba56" width="500">\
 \
-Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
+With this kind of receiver, the operating frequency of the systeme can go as low as 50-100Hz which is still to high to use a magnetic field with a significant amplitude. To decrease this frequency even more, the only way is increasing the magnetic mass and thus the volume. This is contradictory with the purpose of the receiver which must be miniaturized to fit in a human body.\
+\
+To solve these issues, we aim to design a miniaturized receiver that works with a magnetic field of ~1Hz , to limit the absorption into the body and allow greater efficiency at no risk to health.
 
 ![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/48f62a1f-4ea7-4e89-b4dc-7d425449f220)
 
 
 ## Concept
-To decrease the frequency of magnetic field we proposed to:
-* Use a mechanical receiver (instead of inductive) to lower the natural pulsation.
-* Exploit structural multistability to enhance low-frequency energetic behaviours.\
-
-To achieve this, we designed a receiver with:
-* A buckled-beams based structure inducing bistability.
-* A magnetic mass moving with the B field.
+The key limitation of before-mentioned receivers, are their linear behaviour. This resulte in systems with a sinusoidal reponse with the same frequency as the excitation. Which means that if a receiver works best for a certain frequency, the magnetic field must be at the same frequency.
 
 * A piezoelectric stack converting mechanical energy to an electrical form.
 
