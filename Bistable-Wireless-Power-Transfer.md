@@ -28,8 +28,7 @@ To resolve this issue, some research groups proposed using electromechanical rec
 \
 Thus, we aim to reduce this frequency to ~1 Hz, to limit the absorption into the body and allow greater efficiency at no risk to health.
 
-
-![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/60158c74-7ae2-4d9e-acd2-76389f778a93)
+![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/48f62a1f-4ea7-4e89-b4dc-7d425449f220)
 
 
 ## Concept
