@@ -7,7 +7,7 @@
 The use of implanted biomedical devices has significantly increased in modern medicine. To supply these devices without requiring regular surgery, we focus on wireless power transfer through the human body.
 
 ## Health impact of magnetic field
-Exposure to strong and high frequency magnetic field induce the apparition of eddy currents within the human body, and if sufficiently large, they could cause stimulation of nerves and muscles or affect other biological processes. Another undesired outcome is the patient body warming up to the hyperthermia. This phenomenon is the results of eddy currents circulating through the body, but might also come from the mouvement of water molecules induced by the magnetic field (like in a microwave oven). [[1]](https://www.epfl.ch/campus/security-safety/en/lab-safety/hazards/static-magnetic-fields-hazard/)
+Exposure to strong and high frequency magnetic fields induce eddy currents within the human body. If sufficiently large, these currents could cause unwanted stimulation of nerves and muscles, and affect other biological processes. Another undesired outcome is the patient body warming up to the hyperthermia. This phenomenon is the results of eddy currents circulating through the body, but might also come from the mouvement of water molecules induced by the magnetic field (like in a microwave oven). [[1]](https://www.epfl.ch/campus/security-safety/en/lab-safety/hazards/static-magnetic-fields-hazard/)
 
 <img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" height="280">\
 \
