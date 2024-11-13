@@ -7,7 +7,7 @@
 The use of implanted biomedical devices has significantly increased in modern medicine. To supply these devices without requiring regular surgery, we focus on wireless power transfer through the human body.
 
 ## Health impact of magnetic field
-Like warming up food in a microwave oven, exposure to strong and high frequency magnetic field induce heat up to the Hyperthermia. An other undesired outcome is the apparition of electric currents within the human body, and if sufficiently large could cause stimulation of nerves and muscles or affect other biological processes. [[1]](https://www.epfl.ch/campus/security-safety/en/lab-safety/hazards/static-magnetic-fields-hazard/)
+Exposure to strong and high frequency magnetic field induce the apparition of electric currents within the human body, and if sufficiently large, they could cause stimulation of nerves and muscles or affect other biological processes. An other undesired outcome, is the patient body warming up to the hyperthermia. This phenomenon is the results of the electric currents circulating through the body, but also comes froms the mouvement of water molecules induced by the magnetic field (like in a microwave oven). [[1]](https://www.epfl.ch/campus/security-safety/en/lab-safety/hazards/static-magnetic-fields-hazard/)
 
 <img src="https://github.com/user-attachments/assets/46f58914-6c0f-4f93-92b5-3d5531b64fe8" height="280">\
 \
@@ -32,12 +32,13 @@ To solve these issues, we aim to design a miniaturized receiver that works with 
 
 ![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/48f62a1f-4ea7-4e89-b4dc-7d425449f220)
 
-
 ## Concept
 The key limitation of before-mentioned receivers, are their linear behaviour. This resulte in systems with a sinusoidal reponse with the same frequency as the excitation. Which means that if a receiver works best for a certain frequency, the magnetic field must be at the same frequency.
+Since we have such a heavy constraint on the frequency of the magnetic field, we need a system that would still works at its optimal frequency even when excited at a very low frequency. One way to achive this, is by using a non-linear electromecanic receiver.\
+\
+The proposed receiver uses a buckled beam architecture to generate a non-linearity. A magnet is placed at the center of the buckled beam to allow the system to tip over from a stable position to an other with the variation of the magnetic field. An Amplified Piezoelectric Actuator (APA) is used to convert the mechanical energy of the system to electrical energy.
 
-* A piezoelectric stack converting mechanical energy to an electrical form.
+<img src="https://github.com/user-attachments/assets/50f384fb-b7aa-4e48-a82d-2f1c9a4ef84a" width="600">
 
-![path2550-3-2-9-1](https://github.com/user-attachments/assets/50f384fb-b7aa-4e48-a82d-2f1c9a4ef84a)
-
+## Working principle
 ![animated_duffing_mpl](https://github.com/user-attachments/assets/7850213b-1c44-4a84-9caa-947c67d1430e)
