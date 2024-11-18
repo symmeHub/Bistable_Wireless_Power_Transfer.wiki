@@ -1,4 +1,4 @@
-# Welcome to the Non-linear Electromecanique Receiver for Wireless Power Transfer project!
+# Welcome to the Non-linear Electromechanique Receiver for Wireless Power Transfer project!
 
 ![Bistable_WPT_Logo](https://github.com/user-attachments/assets/a7078e45-85d0-47c3-9dbf-860515d3938f)
 
