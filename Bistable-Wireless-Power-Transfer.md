@@ -21,7 +21,7 @@ Moreover, **lower frequency magnetic fields will have an easier time passing thr
 The most traditional WPT transmitter technology works on the principle of electromagnetic induction. When a sinusoidal magnetic field passes through a coil, it produces a sinusoidal electric current of the same frequency.\
 <img src="https://github.com/user-attachments/assets/6d88c8a5-819c-42c0-9bb2-c51a430f4e12" width="500">\
 Those receivers operate at a magnetic field of ~1 Mhz, which puts heavy constraints on the amplitude of the magnetic field used according to health standards.\
-To resolve this issue, some research groups proposed using electromechanical receivers instead. The simplest design works by replacing the coil with a cantilever beam with a magnet at its tip. The sinusoidal magnetic field applies a force on the magnet that bends the beam. Then, a piezoelectric material converts the mechanical energy into electrical energy.  
+To resolve this issue, some research groups proposed using electromechanical receivers instead. The simplest design works by replacing the coil with a cantilever beam with a magnet at its tip [[3]](https://journals.sagepub.com/doi/10.1177/10775463241261751). The sinusoidal magnetic field applies a force on the magnet that bends the beam. Then, a piezoelectric material converts the mechanical energy into electrical energy.  
 
 <img src="https://github.com/user-attachments/assets/3be833d5-496f-4802-b3ae-73bb93b6e973" width="500">\
 \
@@ -40,7 +40,7 @@ Since we have such a heavy constraint on the frequency of the magnetic field, **
 <img src="https://github.com/user-attachments/assets/50f384fb-b7aa-4e48-a82d-2f1c9a4ef84a" width="600">
 
 ## Working principle
-As said before, the main purpose of using an electromechanical non-linear receiver is to multiply the excitating frequency. As such, the displacement of the magnetic mass should illustrate this behaviour. Through analytical analysis, we calculate the governing differential equations of the system [[3]](https://iopscience.iop.org/article/10.1088/1361-665X/ac8d3d/meta). From these equations, we perform a numerical analysis to determine the response of the receiver to a sinusoidal excitation:
+As said before, the main purpose of using an electromechanical non-linear receiver is to multiply the excitating frequency. As such, the displacement of the magnetic mass should illustrate this behaviour. Through analytical analysis, we calculate the governing differential equations of the system [[4]](https://iopscience.iop.org/article/10.1088/1361-665X/ac8d3d/meta). From these equations, we perform a numerical analysis to determine the response of the receiver to a sinusoidal excitation:
 
 <img width="450" alt="deplacement" src="https://github.com/user-attachments/assets/7850213b-1c44-4a84-9caa-947c67d1430e">\
 <img width="500" alt="deplacement" src="https://github.com/user-attachments/assets/e8e7517c-67c8-432e-9fb1-4d7b6de66e9c">\
