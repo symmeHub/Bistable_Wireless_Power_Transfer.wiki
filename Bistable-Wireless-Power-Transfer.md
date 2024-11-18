@@ -13,7 +13,7 @@ Exposure to strong and high frequency magnetic fields induce eddy currents withi
 \
 To prevent the use of dangerous magnetic field, organizations like the ICNIRP suggest the use of norms and guidelines. [[2]](https://www.icnirp.org/cms/upload/publications/ICNIRPemfgdl.pdf)
 
-<img src="https://github.com/user-attachments/assets/6e3ba815-5482-4ee3-af12-be4c877300d4" width="500">\
+<img src="https://github.com/user-attachments/assets/d38b80d6-c6b1-4a06-b19b-9c3c4ab42e58" width="500">\
 \
 As seen on the diagram, in order to use a magnetic field with a greater amplitude, we must decrease the frequency of said magnetic field to avoid any risk on the health of the patient.\
 Moreover, a lower frequency magnetic field will have an easier time passing through conductive materials like a steel housing of an implanted device.
@@ -33,7 +33,7 @@ To solve these issues, we aim to design a miniaturized receiver that works with 
 ![Inductive_vs_Electrodynamic_WPT](https://github.com/user-attachments/assets/48f62a1f-4ea7-4e89-b4dc-7d425449f220)
 
 ## Concept
-The key limitation of aforementioned receivers are their linear behaviour. This results in systems with a sinusoidal response with the same frequency as the excitation, which means that if a receiver works best for a certain frequency, the magnetic field must be at the same frequency.
+The key limitation of aforementioned receivers are their linear behaviour. This results in systems with a sinusoidal response with the same frequency as the excitation, which means that if a receiver works best for a certain frequency, the magnetic field must be at the same frequency for an optimal power transfer.
 Since we have such a heavy constraint on the frequency of the magnetic field, we need a system that would still operate at its optimal frequency even when excited at a very low frequency. One way to achieve this is by using a non-linear electromechanical receiver.\
 \
 The proposed receiver uses a buckled beam architecture that induces Duffing-type non-linearity. A magnet is placed at the center of the buckled beam to allow the system to tip over from a stable position to another with the variation of the magnetic field. An Amplified Piezoelectric Actuator (APA) is used to convert the mechanical energy of the system into electrical energy.
@@ -41,4 +41,8 @@ The proposed receiver uses a buckled beam architecture that induces Duffing-type
 <img src="https://github.com/user-attachments/assets/50f384fb-b7aa-4e48-a82d-2f1c9a4ef84a" width="600">
 
 ## Working principle
-![animated_duffing_mpl](https://github.com/user-attachments/assets/7850213b-1c44-4a84-9caa-947c67d1430e)
+As said before, the main purpose of using a electromecanical non-linear receiver is to multiply the excitating frequency. As such, the displacement of the magnetic mass should show this behaviour. Through analitical analysis, we calculate the governing differential equations of the system []. From these equations, we perform a numerical analysis to determine the response of the receiver to a sinusoidal excitation:
+
+<img width="500" alt="deplacement" src="https://github.com/user-attachments/assets/e8e7517c-67c8-432e-9fb1-4d7b6de66e9c">\
+\
+<img width="450" alt="deplacement" src="https://github.com/user-attachments/assets/7850213b-1c44-4a84-9caa-947c67d1430e">
