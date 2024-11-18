@@ -19,11 +19,11 @@ Moreover, **lower frequency magnetic fields will have an easier time passing thr
 
 ## Wireless Power Transfer for Medical Application
 The most traditional WPT transmitters technology work on the principle of electromagnetic induction. When a sinusoidal magnetic field pass in a coil, it produce a sinusoidal electric current of the same frequency.\
-<img src="https://github.com/user-attachments/assets/37370a01-53e8-48fc-ab30-3e3c5faa72fb" width="500">\
+<img src="https://github.com/user-attachments/assets/6d88c8a5-819c-42c0-9bb2-c51a430f4e12" width="500">\
 Those receivers operate at a magnetic field of ~1 Mhz, which put heavy constraint on the amplitude of the magnetic field used according to health standards.\
 To resolve this issue, some research groups proposed using electromechanical receivers instead. The simplest design works by replacing the coil by a cantilever beam with a magnet at its tip. The sinusoidal magnetic field applies a force on the magnet that bends the beam. Then, a piezoelectric material converts the mechanical energy into electrical energy.  
 
-<img src="https://github.com/user-attachments/assets/2c6d4efe-4872-4d48-82b9-04e0e5fcba56" width="500">\
+<img src="https://github.com/user-attachments/assets/3be833d5-496f-4802-b3ae-73bb93b6e973" width="500">\
 \
 With this kind of receiver, the operating frequency of the system can go as low as 50-100Hz which is still to high to use a magnetic field with a significant amplitude. To further decrease this frequency, the only way is increasing the magnetic mass and thus the volume. This is contradictory with the purpose of the receiver which must be miniaturized to fit inside a human body.\
 \
